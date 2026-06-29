@@ -1,0 +1,258 @@
+*  {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 90%;
+    margin: auto;
+}
+
+.info-bar {
+    background-color: #016B38;
+    max-width: 100%;
+    height: 50px;
+    
+}
+
+.info-bar a {
+    color: white;
+}
+
+.info-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info {
+    display: flex;
+    justify-content: start;
+    gap:30px;
+    margin-top: 12px;
+}
+
+.s-media {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 12px;
+}
+
+
+.navbar a {
+    color: #5E5E5E;
+    font-size: 20px;
+}
+
+.navbar a:hover {
+    color: #B08968;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.navbar .links {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    align-items: center;
+}
+
+.bars {
+    display: none;
+}
+
+.b-img {
+    background-image: url(../images/instruction.svg); 
+    max-width: 100%;
+    height: 663px;
+    background-repeat: no-repeat;
+    background-size: cover;   
+    filter: brightness(60%)
+}
+.b-content {
+    width: 750px;
+    margin:auto;
+    padding: 150px;
+}
+.b-content h2, p {
+    color: white;
+    padding: 20px 0px;
+    
+}
+
+.b-content a {
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 10px 40px;
+    display: block;
+    margin-top: 50px;
+    width: 150px;
+    margin-left: 150px;
+    color: white;
+}
+
+.about-us {
+    background-image: url(../images/bk\ construction.svg);
+    max-width: 1440px;
+    height: 508px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 50px;
+}
+
+.b-construction {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.b-construction .masters-content p {
+    color: #5E5E5E;
+    max-width: 500px;
+}
+
+.b-construction .masters-content button {
+   background-color: #B08968;
+   color: white;
+   padding: 10px 50px;
+   border: none;
+   border-radius: 5px;
+   margin-left: 100px;
+   margin-top: 20px;
+   transition: 0.4s;
+}
+
+.b-construction .masters-content button:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #016B38;
+}
+
+.line {
+    background-color: #B08968;
+    max-width: 60px;
+    height: 4px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.b-historical {
+    background-color: #1b1919;
+    max-width: 1800px;
+    height: 600px;
+}
+
+.projects .project-title {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+
+.projects .project-title h2 {
+    color: white;
+}
+.projects .project-title a {
+    color: white;
+    border: 1px solid #B08968;
+    padding: 10px 40px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.projects .project-title a:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #B08968;
+    border: 2px solid white;
+    color: #1b1919;
+}
+
+
+.projects .building {
+    background-image: url(../images/building.svg);
+    width: 295px;
+    height: 370px;
+}
+
+.projects .sirvansah {
+    background-image: url(../images/sirvansah.svg);
+    width: 295px;
+    height: 370px;
+}
+
+.projects .divanx {
+    background-image: url(../images/divanx.svg);
+    width: 295px;
+    height: 370px;
+}
+
+.projects .qiz-qalasi {
+    background-image: url(../images/qiz\ qalasi.svg);
+    width: 295px;
+    height: 370px;
+}
+
+.projects .project-photos {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin-top: 50px;
+}
+
+.projects .project-photo {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+} 
+
+.projects .project-photo a {
+    display: block;
+    padding: 10px 30px;
+    color: #B08968;
+}
+
+.bk-naxish {
+    background-image: url(../images/bk-naxish.svg);
+    background-color: rgb(231, 230, 230);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.bk-naxish .services .service p {
+    color:#5E5E5E ;
+}
+
+.bk-naxish .services .service {
+    background-color: white;
+    transition: 0.5s;
+    padding: 30px;
+}
+
+.bk-naxish .services .service:hover {
+    border-bottom:5px solid #016B38;
+    scale: 1.1;
+}
+
+.bk-naxish .services {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    grid-gap: 30px;
+    margin-top: 50px;
+}
+.bk-naxish .container h2 {
+    padding-top: 50px;
+}
+
+.bk-naxish .services .service a{
+    color: #5E5E5E;
+}
+.bk-naxish .services .service a:hover {
+    color: #016B38;
+}

@@ -1,0 +1,56 @@
+@media (max-width: 1200px) {
+    
+}
+
+@media (max-width: 992px) {
+
+}
+
+
+@media (max-width: 768px) {
+    .info-bar {
+        display: none;
+    }
+    .navbar .link {
+        display: none;
+    }
+    .navbar .bars {
+        display: block;
+    }
+
+    .navbar .logo img {
+        width: 300px;
+    }
+    .b-content {
+        width: 500px;
+        margin-left: -100px
+    }
+
+    .b-construction {
+        display: block;
+    }
+    .b-construction img {
+        margin-left: -50px;
+        margin-bottom: 30px;
+    }
+    .projects .project-photos{
+        display: block;
+    }
+
+    .b-historical {
+        height: auto;
+        margin-top: 250px;
+    }
+
+    .bk-naxish .services {
+        display: block;
+    }
+    .bk-naxish .services .service {
+        margin: 20px 0;
+    }
+    
+}
+
+@media (max-width: 600px) {
+
+}
