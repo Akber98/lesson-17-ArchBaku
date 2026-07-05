@@ -75,7 +75,10 @@
     .line3 {
         display: none;
     }
-}
+    .footer-content {
+        display: block;
+    }
+
 
 @media (max-width: 600px) {
 
