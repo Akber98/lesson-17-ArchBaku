@@ -48,7 +48,33 @@
     .bk-naxish .services .service {
         margin: 20px 0;
     }
-    
+    .bk-naxish {
+        padding: 30px 0;
+    }
+
+    .bk-texnika .technicals {
+        display: block;
+    }
+    .bk-texnika a {
+        margin-left: 0px;
+        margin-top: 30px;
+    }
+
+    .bk-new .news {
+        display: inline-block;
+    }
+    .bk-new .more-a a{
+        margin-left: 150px;
+    }
+    .contact .contact-content {
+        display: block;
+    }
+    .contact .contact-content .contact-icons .contact-icon img {
+        display: none;
+    }
+    .line3 {
+        display: none;
+    }
 }
 
 @media (max-width: 600px) {
